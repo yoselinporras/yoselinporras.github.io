@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yoselin Porras | Desarrolladora Full Stack</title>
+  <meta name="description" content="Portafolio de Yoselin Porras Reyes, desarrolladora full stack: React, Angular, .NET, Node.js y SQL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Pantalla de bienvenida -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <p class="intro-name">Yoselin <span class="grad">Porras</span></p>
+      <span class="intro-line"></span>
+      <p class="intro-role">Desarrolladora Full Stack</p>
+    </div>
+  </div>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <header class="nav-wrap">
+    <nav class="nav">
+      <a href="#inicio" class="logo">Yoselin<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Cambiar tema">
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12h2.5M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero container">
+      <div class="hero-text">
+        <div class="badges reveal">
+          <span class="badge">Informática Empresarial · UCR</span>
+          <span class="badge"><i class="dot"></i> Disponible para nuevas oportunidades</span>
+        </div>
+        <h1 class="reveal">Yoselin <span class="grad">Porras</span></h1>
+        <p class="role reveal">Desarrolladora Full Stack</p>
+        <span class="hero-line reveal"></span>
+        <p class="lead reveal">
+          Construyo aplicaciones web de principio a fin, desde la base de datos y la API hasta interfaces
+          cuidadas y adaptadas a celular, con React, Angular, .NET y Node.js.
+        </p>
+        <div class="cta reveal">
+          <a href="#proyectos" class="btn btn-primary">
+            Ver mi trabajo
+            <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+          <a href="cv.pdf" class="btn btn-ghost" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            Descargar CV
+          </a>
+        </div>
+        <div class="hero-meta reveal">
+          <a class="round-icon" href="https://github.com/yoselinporras" target="_blank" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          </a>
+          <a class="round-icon" href="https://www.linkedin.com/in/yoselin-porras-reyes-08a9722b3" target="_blank" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+          </a>
+          <a class="round-icon" href="mailto:yoselinporras034@gmail.com" aria-label="Correo">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <span class="location">
+            <svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Cartago, Costa Rica
+          </span>
+        </div>
+      </div>
+
+      <!-- Ventanita de código decorativa -->
+      <div class="code-window reveal" aria-hidden="true">
+        <div class="code-bar">
+          <span class="c-dot r"></span><span class="c-dot y"></span><span class="c-dot g"></span>
+          <span class="code-file">yoselin.ts</span>
+        </div>
+<pre class="code"><span class="k">const</span> <span class="v">yoselin</span> = {
+  <span class="p">rol</span>: <span class="s">"Full Stack Developer"</span>,
+  <span class="p">ubicacion</span>: <span class="s">"Cartago, CR"</span>,
+  <span class="p">frontend</span>: [<span class="s">"React"</span>, <span class="s">"Angular"</span>, <span class="s">"TypeScript"</span>],
+  <span class="p">backend</span>: [<span class="s">".NET"</span>, <span class="s">"Node.js"</span>, <span class="s">"Express"</span>],
+  <span class="p">datos</span>: [<span class="s">"SQL Server"</span>, <span class="s">"PostgreSQL"</span>],
+  <span class="p">cafe</span>: <span class="n">Infinity</span>,
+  <span class="p">disponible</span>: <span class="k">true</span>,
+};
+
+<span class="v">yoselin</span>.<span class="f">construir</span>(<span class="s">"tu próxima app"</span>);<span class="cursor"></span></pre>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos" class="section container">
+      <p class="eyebrow reveal">Proyectos</p>
+      <h2 class="reveal">Trabajos seleccionados</h2>
+
+      <div class="projects">
+        <!-- Garras del Sabor -->
+        <article class="card project featured reveal">
+          <div class="thumb thumb-contain"><img src="img/garras-del-sabor.png" alt="Plato de picadillo de cáscara de plátano" loading="lazy" /></div>
+          <div class="project-body">
+            <div class="project-head">
+              <div>
+                <p class="kicker">Full stack · Multimedios UCR · Proyecto individual</p>
+                <h3>Garras del Sabor</h3>
+              </div>
+              <a class="arrow-link" href="https://github.com/yoselinporras/GarrasDelSabor" target="_blank" aria-label="Ver Garras del Sabor en GitHub">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <p>Aplicación web de recetas que presenta el picadillo de cáscara de plátano, un platillo tradicional de Turrialba, con historia, ingredientes y preparación paso a paso con animaciones. El contenido se carga desde una API propia que guarda los datos en XML.</p>
+            <p class="contrib"><strong>Mi aporte:</strong> lo hice todo de principio a fin: diseño de la interfaz en Figma (escritorio y móvil), frontend en React con versiones para escritorio y celular, API en ASP.NET Core con endpoints para recetas, usuarios y configuración, y documentación con Swagger.</p>
+            <ul class="tags"><li>Figma</li><li>React</li><li>Vite</li><li>Framer Motion</li><li>ASP.NET Core</li><li>C#</li><li>XML</li><li>Swagger</li></ul>
+            <div class="links">
+              <a href="https://github.com/yoselinporras/GarrasDelSabor" class="btn btn-sm btn-primary" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hotel Marea Azul -->
+        <article class="card project reveal">
+          <div class="thumb thumb-hotel">
+            <svg viewBox="0 0 24 24"><path d="M2 16c2 0 2-1.5 4-1.5S8 16 10 16s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 20c2 0 2-1.5 4-1.5S8 20 10 20s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M5 12V5h14v7M9 12V9h6v3"/></svg>
+            <span>Hotel Marea Azul</span>
+          </div>
+          <div class="project-body">
+            <div class="project-head">
+              <div>
+                <p class="kicker">Ingeniería de Software · Proyecto en equipo</p>
+                <h3>Hotel Marea Azul</h3>
+              </div>
+              <a class="arrow-link" href="https://github.com/Kazuyori22/Backend_HotelMareaAzul" target="_blank" aria-label="Ver el backend del Hotel Marea Azul en GitHub">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <p>Sistema de gestión de reservas hoteleras con un sitio para clientes y un panel administrativo. Frontend y backend como proyectos independientes con Clean Architecture, trabajado con Scrum.</p>
+            <p class="contrib"><strong>Mi aporte:</strong> módulo completo de ofertas (backend, sitio y panel), formulario de reservas, temporadas y creación del hotel, actualización del contenido del sitio con carga de imágenes, autorizaciones, alertas de confirmación y la pantalla de bitácoras.</p>
+            <ul class="tags"><li>Angular</li><li>C#</li><li>ASP.NET Core Web API</li><li>SQL Server</li><li>Clean Architecture</li><li>Scrum</li></ul>
+            <div class="links">
+              <a href="https://github.com/Kazuyori22/Backend_HotelMareaAzul" class="btn btn-sm btn-ghost" target="_blank">Backend</a>
+              <a href="https://github.com/Vic2002UCR/MareaAzulFrontend" class="btn btn-sm btn-ghost" target="_blank">Sitio clientes</a>
+              <a href="https://github.com/Vic2002UCR/MareaAzulFrontendAdmin" class="btn btn-sm btn-ghost" target="_blank">Panel admin</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Abejas Meliponas -->
+        <article class="card project reveal">
+          <div class="thumb"><img src="img/mapa-sede.jpg" alt="Mapa ilustrado de la Sede del Atlántico de la UCR donde se ubican los meliponarios" loading="lazy" /></div>
+          <div class="project-body">
+            <div class="project-head">
+              <div>
+                <p class="kicker">Plataforma educativa · TCU-627 UCR · Proyecto en equipo</p>
+                <h3>Abejas Meliponas</h3>
+              </div>
+              <a class="arrow-link" href="https://github.com/yoselinporras/TCUAbejas" target="_blank" aria-label="Ver Abejas Meliponas en GitHub">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <p>Sitio educativo e interactivo para que niñas y niños conozcan las abejas sin aguijón de la Sede del Atlántico: especies, mapas de colmenas 2022 y 2026, cinco juegos y formulario de comentarios.</p>
+            <p class="contrib"><strong>Mi aporte:</strong> levantamiento de requerimientos, mapas de colmenas 2026, nuevo nivel del rompecabezas, mejoras del laberinto, vista para celular, optimización de imágenes y seguridad del formulario.</p>
+            <ul class="tags"><li>PHP</li><li>MVC</li><li>JavaScript</li><li>Bootstrap</li><li>Leaflet</li><li>Phaser</li></ul>
+            <div class="links">
+              <a href="https://github.com/yoselinporras/TCUAbejas" class="btn btn-sm btn-ghost" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section id="experiencia" class="section container">
+      <p class="eyebrow reveal">Experiencia</p>
+      <h2 class="reveal">Trayectoria</h2>
+
+      <div class="two-col">
+        <div>
+          <h3 class="col-title reveal">Experiencia laboral</h3>
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="date">Ago 2026 – Nov 2026 · Práctica profesional</span>
+              <h4>Practicante de desarrollo de software</h4>
+              <p class="org">Nearlinx · Proyecto SupportDesk</p>
+              <p>Plataforma de mesa de ayuda donde los correos de soporte de un cliente se convierten en tickets que atienden agentes y supervisores.</p>
+              <ul class="bullets">
+                <li>Inicio de sesión con Microsoft 365 (SSO), roles por cuenta y selector de cuentas.</li>
+                <li>Módulo de tickets: filtros, hilos de respuestas, no leídos, adjuntos, notificaciones y sincronización de respuestas externas.</li>
+                <li>CRUD de clientes, panel de control, reportes operativos y diseño compacto para pantallas pequeñas.</li>
+                <li>Levantamiento de requerimientos, pruebas, un pull request por tarea, CI y despliegue automático a AWS.</li>
+              </ul>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>AWS</li></ul>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="col-title reveal">Formación</h3>
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="date">2021 – 2026</span>
+              <h4>Bachillerato en Informática Empresarial</h4>
+              <p class="org">Universidad de Costa Rica</p>
+              <p>Egresada con el plan de estudios completo. Título en abril de 2027.</p>
+            </li>
+          </ol>
+          <h3 class="col-title reveal spaced">Idiomas</h3>
+          <ul class="langs reveal">
+            <li><strong>Español</strong><span>Nativo</span></li>
+            <li><strong>Inglés</strong><span>Intermedio (B1)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi" class="section container">
+      <p class="eyebrow reveal">Sobre mí</p>
+      <h2 class="statement reveal">Soy Yoselin. <span class="grad">Me gusta construir la aplicación completa</span>, de la base de datos a la pantalla.</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Soy egresada de Informática Empresarial de la Universidad de Costa Rica. Trabajo tanto en frontend como en backend: diseño la interfaz, construyo la API, modelo la base de datos y me aseguro de que todo funcione bien también en el celular.</p>
+          <p>En mi práctica en Nearlinx trabajé en una plataforma real en producción, desde el levantamiento de requerimientos hasta el despliegue. En la universidad he trabajado en equipo con Scrum y también he llevado proyectos sola de principio a fin, incluido el diseño en Figma.</p>
+          <p>Busco un equipo donde pueda seguir aprendiendo, aportar desde el primer día y crecer en el desarrollo de software.</p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Actualmente</dt><dd>Buscando un puesto como desarrolladora</dd></div>
+          <div><dt>Ubicación</dt><dd>Cartago, Costa Rica</dd></div>
+          <div><dt>Me encargo de</dt><dd>Requerimientos, diseño, frontend, backend y base de datos</dd></div>
+          <div><dt>Habilidades blandas</dt><dd>Proactividad, comunicación, adaptabilidad y trabajo en equipo</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section container">
+      <p class="eyebrow reveal">Stack tecnológico</p>
+      <h2 class="reveal">Con qué construyo</h2>
+      <div class="skills">
+        <div class="card reveal">
+          <h3>Frontend</h3>
+          <ul class="tags"><li>React</li><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS</li><li>Tailwind CSS</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Backend</h3>
+          <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>.NET Framework</li><li>Web API REST</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>Java</li><li>PHP</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Bases de datos</h3>
+          <ul class="tags"><li>SQL Server</li><li>PostgreSQL</li><li>MongoDB</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Arquitectura</h3>
+          <ul class="tags"><li>MVC</li><li>N-Capas</li><li>Clean Architecture</li><li>DDD</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Herramientas</h3>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>Postman</li><li>Figma</li><li>Trello</li><li>Scrum</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section container contact">
+      <div class="contact-card card reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2>¿Trabajamos juntos?</h2>
+        <p class="lead">Estoy abierta a oportunidades laborales, proyectos y colaboraciones. ¡Escríbeme!</p>
+        <div class="cta">
+          <a href="mailto:yoselinporras034@gmail.com" class="btn btn-primary">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            yoselinporras034@gmail.com
+          </a>
+          <a href="https://github.com/yoselinporras" class="btn btn-ghost" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/yoselin-porras-reyes-08a9722b3" class="btn btn-ghost" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Yoselin Porras Reyes · Hecho con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <a href="#inicio" class="to-top" id="toTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

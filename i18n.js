@@ -42,7 +42,7 @@ window.I18N_EN = {
 
   "bees.alt": "Illustrated map of the UCR Atlantic Campus, where the stingless bee hives are located",
   "bees.kicker": "Educational platform · TCU-627 UCR · Team project",
-  "bees.aria": "View Abejas Meliponas on GitHub",
+  "bees.aria": "View the Abejas Meliponas website",
   "bees.desc": "An interactive educational website that teaches children about the stingless bees of the UCR Atlantic Campus: species, 2022 and 2026 hive maps, five games and a feedback form.",
   "bees.contrib": "<strong>My role:</strong> requirements gathering, the 2026 hive maps, a new puzzle level, maze improvements, the mobile view, image optimization and form security.",
 
